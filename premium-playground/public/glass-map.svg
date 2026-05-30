@@ -1,0 +1,16 @@
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="red-grad" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0000"/>
+      <stop offset="100%" stop-color="red"/>
+    </linearGradient>
+    <linearGradient id="blue-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0000"/>
+      <stop offset="100%" stop-color="blue"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="40" height="40" fill="black"></rect>
+  <rect x="0" y="0" width="40" height="40" rx="20" fill="url(#red-grad)" />
+  <rect x="0" y="0" width="40" height="40" rx="20" fill="url(#blue-grad)" style="mix-blend-mode: screen" />
+  <rect x="1.4" y="1.4" width="37.2" height="37.2" rx="20" fill="hsl(0 0% 50% / 0.93)" style="filter:blur(7px)" />
+</svg>
